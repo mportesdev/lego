@@ -1,7 +1,7 @@
 [project]
 name = "lego"
 version = "0.1.0"
-requires-python = "==3.15.1"
+requires-python = "==3.15.2"
 dependencies = [
     "dj-database-url==3.1.2",
     "django==6.1.3",
